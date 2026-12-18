@@ -1,0 +1,122 @@
+{
+  "prereg_sha256": "e87ff78abf08e4a26cae12a07a70ba4b21d0188a1fa69edb93a8c07779450c4b",
+  "events_raw": 298,
+  "events_dedup": 256,
+  "holdout_starts": "2025-05-12",
+  "equity": {
+    "long_raises_discovery": {
+      "n": 99,
+      "mean_net_excess": 0.0008569407193743468,
+      "ci95": [
+        -0.0181087508103407,
+        0.020611515179458844
+      ],
+      "mean_without_best_month": -0.00399907716495349,
+      "mean_without_top5_trades": -0.011183443937710126,
+      "thin_sample": false
+    },
+    "long_raises_holdout": {
+      "n": 36,
+      "mean_net_excess": 0.0071008651262506545,
+      "ci95": [
+        -0.019607636603345482,
+        0.033361674898858246
+      ],
+      "mean_without_best_month": 0.0009234470625849669,
+      "mean_without_top5_trades": -0.011583551463912925,
+      "thin_sample": false
+    },
+    "short_cuts_discovery": {
+      "n": 79,
+      "mean_net_excess": 0.005088713439286326,
+      "ci95": [
+        -0.01437498571350213,
+        0.024400803110858918
+      ],
+      "mean_without_best_month": -0.003587282846405352,
+      "mean_without_top5_trades": -0.005331673829138922,
+      "thin_sample": false
+    },
+    "short_cuts_holdout": {
+      "n": 41,
+      "mean_net_excess": -0.007481803905565605,
+      "ci95": [
+        -0.031181487612969374,
+        0.017701160188051186
+      ],
+      "mean_without_best_month": -0.011080678651646431,
+      "mean_without_top5_trades": -0.02509900096057207,
+      "thin_sample": false
+    },
+    "combined_discovery": {
+      "n": 178,
+      "mean_net_excess": 0.0027350870388858414,
+      "ci95": [
+        -0.01127057094265922,
+        0.016366324728910076
+      ],
+      "mean_without_best_month": -0.0013631824195878472,
+      "mean_without_top5_trades": -0.003896872144342214,
+      "thin_sample": false
+    },
+    "combined_holdout": {
+      "n": 77,
+      "mean_net_excess": -0.000663932669911249,
+      "ci95": [
+        -0.019312213194713664,
+        0.017514975846065532
+      ],
+      "mean_without_best_month": -0.006147058565725544,
+      "mean_without_top5_trades": -0.010771021597175226,
+      "thin_sample": false
+    }
+  },
+  "random_baseline": {
+    "observed": -0.000663932669911249,
+    "random_mean": 0.004101017373138508,
+    "percentile": 30.0
+  },
+  "portfolios": {
+    "long": {
+      "net_return": 0.2560924904888109,
+      "sharpe": 1.1462175064259537,
+      "sortino": 1.772984682806347,
+      "max_drawdown": -0.16091789093423992
+    },
+    "short": {
+      "net_return": -0.004725763345469591,
+      "sharpe": 0.040001445325208135,
+      "sortino": 0.05834691393325995,
+      "max_drawdown": -0.1945353455357467
+    },
+    "combined": {
+      "net_return": 0.21842315012803049,
+      "sharpe": 1.057163122820124,
+      "sortino": 1.641759606108511,
+      "max_drawdown": -0.06898423254029662
+    },
+    "spy_buy_hold": {
+      "net_return": 0.19935244742204872,
+      "sharpe": 0.5989286207930558,
+      "sortino": 0.9996223427071358,
+      "max_drawdown": -0.21492901856677027
+    }
+  },
+  "options": {
+    "candidates": 255,
+    "filled": 105,
+    "skipped": {
+      "entry quote older than 30 min": 90,
+      "no quote at entry": 55,
+      "one contract exceeds premium cap": 5
+    },
+    "mean_return": 0.008160562503700468,
+    "shares_mean_return_same_events": 0.004279861969867544
+  },
+  "verdict": "REJECT",
+  "reasons": [
+    "holdout 95% interval for mean net excess return includes zero",
+    "result disappears without the best month",
+    "does not beat matched random selections at the pre-registered percentile"
+  ]
+}

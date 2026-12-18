@@ -1,0 +1,21 @@
+{
+  "hypothesis": "Explicit guidance raises are followed by positive and guidance cuts by negative 20-session returns in excess of SPY, net of costs",
+  "event": "company guidance raise or cut; first time seen; later revisions excluded",
+  "entry": "close of the first session that ends after the headline was first seen",
+  "holding_sessions": 20,
+  "capital": 100000,
+  "max_positions": 10,
+  "commission_bps": 1,
+  "slippage_bps": 5,
+  "borrow_bps_per_year": 50,
+  "max_premium": 1000,
+  "option_half_spread_pct": 0.04,
+  "option_commission": 0.65,
+  "quote_missing_rate": 0.2,
+  "quote_stale_rate": 0.35,
+  "holdout_fraction": 0.3,
+  "min_events_per_side": 30,
+  "random_draws": 300,
+  "random_percentile_required": 95,
+  "seed": 11
+}
